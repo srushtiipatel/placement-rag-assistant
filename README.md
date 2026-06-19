@@ -1,4 +1,3 @@
-```markdown
 # 📚 Placement Prep RAG Assistant
 
 [![Python](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
@@ -131,18 +130,7 @@ Open your browser at `http://localhost:8501` and start uploading documents!
 
 ---
 
-## 📸 Screenshots
 
-> *Placeholder – add your own screenshots here*
-
-![Chat Interface](screenshots/chat.png)
-*Main chat interface showing question and answer with sources*
-
-![Sidebar Upload](screenshots/upload.png)
-*Sidebar with file uploader and processing button*
-
-![Sources Expand](screenshots/sources.png)
-*Expanded sources showing filename and page number*
 
 ---
 
@@ -177,6 +165,3 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 - [HuggingFace](https://huggingface.co/) for the embedding model
 
 ---
-
-**Happy Preparing!** 🎯
-```
